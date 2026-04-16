@@ -118,6 +118,6 @@ This project helps in understanding basic feedback control systems and can be ex
 ---
 
 ## Author
-Anjali
 
-[Your Name]
+
+[Anjali]
